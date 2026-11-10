@@ -29,6 +29,11 @@ a terminal app for switching gnome themes. it's one python file using `curses`, 
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
 
+<!-- screenshots: drop the images in docs/screenshots/ and take away the comment markers around these
+![the theme list](docs/screenshots/switcher.png)
+![a theme applied](docs/screenshots/applied.png)
+-->
+
 ## what it does
 
 - browse the themes by category (macos, windows, linux)
