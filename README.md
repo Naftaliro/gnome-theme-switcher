@@ -52,7 +52,7 @@ a terminal app for switching gnome themes. it's one python file using `curses`, 
 download it, check it against [SHA256SUMS.txt](SHA256SUMS.txt), read it, run it:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Naftaliro/gnome-theme-switcher/v1.5.0/install.sh -o gts-install.sh
+curl -fsSL https://raw.githubusercontent.com/Naftaliro/gnome-theme-switcher/v1.5.1/install.sh -o gts-install.sh
 sha256sum gts-install.sh
 less gts-install.sh
 chmod +x gts-install.sh && ./gts-install.sh
@@ -61,7 +61,7 @@ chmod +x gts-install.sh && ./gts-install.sh
 or in one line if you trust it:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Naftaliro/gnome-theme-switcher/v1.5.0/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Naftaliro/gnome-theme-switcher/v1.5.1/install.sh | bash
 ```
 
 it goes in `~/.local/bin/gnome-theme-switcher` and gets added to your PATH. then just run `gnome-theme-switcher`.
