@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: 2026 Naftali <https://github.com/Naftaliro>
+# SPDX-FileCopyrightText: 2026 Mitchell Berg <https://github.com/Naftaliro>
 """
-GNOME Theme Switcher — v1.5.0
+GNOME Theme Switcher — v1.5.1
 
 A terminal-based theme manager for switching between system-wide GNOME themes.
 
@@ -10,7 +10,7 @@ This software is provided "as is", without warranty of any kind, express or impl
 Use at your own risk. For full details, see the LICENSE file in the repository.
 This project is not affiliated with any of the upstream theme authors.
 
-Copyright (c) 2026 Naftali
+Copyright (c) 2026 Mitchell Berg
 """
 
 import curses
@@ -30,7 +30,7 @@ from datetime import datetime
 from enum import IntEnum
 
 # ─── Version ─────────────────────────────────────────────────────────────────
-VERSION = "1.5.0"
+VERSION = "1.5.1"
 
 # ─── Exit / Error Codes ─────────────────────────────────────────────────────
 class ExitCode(IntEnum):
