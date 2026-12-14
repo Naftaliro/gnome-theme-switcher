@@ -1,19 +1,19 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: 2026 Naftali <https://github.com/Naftaliro>
+# SPDX-FileCopyrightText: 2026 Mitchell Berg <https://github.com/Naftaliro>
 #
 # GNOME Theme Switcher — Installer
 #
 # This script is provided "as is", without warranty of any kind. Use at your own risk.
 # For full details, see the LICENSE file in the repository.
 #
-# Copyright (c) 2026 Naftali
+# Copyright (c) 2026 Mitchell Berg
 # Installs the TUI application to ~/.local/bin/ so it can be run from anywhere.
 #
 # Usage:
 #   chmod +x install.sh && ./install.sh
 #   # or
-#   curl -fsSL https://raw.githubusercontent.com/Naftaliro/gnome-theme-switcher/v1.5.0/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/Naftaliro/gnome-theme-switcher/v1.5.1/install.sh | bash
 #
 
 set -euo pipefail
@@ -26,7 +26,7 @@ warn()  { echo -e "${YELLOW}[WARN]${NC}  $*"; }
 INSTALL_DIR="${HOME}/.local/bin"
 CONFIG_DIR="${HOME}/.config/gnome-theme-switcher"
 APP_NAME="gnome-theme-switcher"
-REPO_RAW="https://raw.githubusercontent.com/Naftaliro/gnome-theme-switcher/v1.5.0"
+REPO_RAW="https://raw.githubusercontent.com/Naftaliro/gnome-theme-switcher/v1.5.1"
 
 echo -e "${BOLD}"
 cat << 'EOF'
